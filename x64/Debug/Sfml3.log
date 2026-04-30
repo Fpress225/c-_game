@@ -1,0 +1,13 @@
+﻿  main.cpp
+E:\project\Sfml3\Sfml3\Textures.h(12,36): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+  (компиляция исходного файла "main.cpp")
+  
+E:\project\Sfml3\Sfml3\Textures.h(13,33): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+  (компиляция исходного файла "main.cpp")
+  
+E:\project\Sfml3\Sfml3\Textures.h(14,35): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+  (компиляция исходного файла "main.cpp")
+  
+  Sfml3.vcxproj -> E:\project\Sfml3\x64\Debug\Sfml3.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
